@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<html>
+    <head>
+        <title>CRUD Redações</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+    <form action="Controlador" method="post">
+        <h1>CRUD Redações</h1></br></br>
+        
+        <label>Código:</label></br>
+        <input type="number" name="txtCodigo"></br></br>
+
+        <label>Título:</label></br>
+        <input type="text" name="txtTitulo"></br></br>
+
+        <label>Texto:</label></br>
+        <textarea name="txtTexto" rows="10" cols="50"></textarea></br></br>
+
+        <label>Nota:</label></br>
+        <input type="number" name="txtNota" step="0.1" min="0" max="10"></br></br>
+
+        <input type="submit" value="Cadastrar" name="b1"> &nbsp;&nbsp;
+        <input type="submit" value="Listar" name="b1"> &nbsp;&nbsp;
+        <input type="submit" value="ConsultarTitulo" name="b1"> &nbsp;&nbsp;
+        <input type="submit" value="ConsultarNota" name="b1"> &nbsp;&nbsp;
+        <input type="submit" value="ConsultarGeral" name="b1"> &nbsp;&nbsp;
+    </form>
+</body>
+</html>

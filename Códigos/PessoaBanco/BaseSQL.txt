@@ -1,0 +1,6 @@
+Base: WEB2
+
+create table pessoa(
+codigo serial primary key,
+nome varchar(100)
+);

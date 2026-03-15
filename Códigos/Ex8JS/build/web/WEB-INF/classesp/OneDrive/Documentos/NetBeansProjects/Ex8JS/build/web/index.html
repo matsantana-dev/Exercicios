@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<html>
+    <head>
+        <title>TODO supply a title</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <script type="text/javascript">
+            function validar(){
+                let nome="";
+                let peso=0.0;
+                let altura=0.0;
+                try{
+                    nome=document.getElementById("idNome").value;
+                    peso=parseFloat(document.getElementById("idPeso").value);
+                    altura=parseFloat(document.getElementById("idAltura").value);
+                    
+                    if(nome.length<3){
+                        alert("Nome muito pequeno, maior que 3.");
+                        return(false);
+                    }
+                    if((peso<0)||(peso>600)){
+                        alert("Peso inválido, deve estar entre [0,600]");
+                        return(false);
+                    }
+                    if((altura<0)||(altura>3)){
+                        alert("Altura inválida, deve estar entre [0,3]");
+                        return(false);
+                    }
+                    return(true);
+                }
+                catch(erro){
+                    alert("Erro: "+erro);
+                    return(false);
+                }
+                
+            }
+        </script>
+    </head>
+    <body>
+        <form action="Verificar" method="post" onsubmit="return validar()">
+            Nome:<input type="text" name="txtNome" id="idNome" minlength="3" required /><br/>
+            Peso:<input type="number" name="txtPeso" id="idPeso" min="0" max="600" required /><br/>
+            Altura:<input type="number" step="0.1" name="txtAltura" id="idAltura" min="0" max="3" required /><br/>
+            <input type="submit" name="b1" value="Calcular" />
+        </form>
+    </body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<html>
+    <head>
+        <title>Exercício 3 - Lista JPA</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <fieldset>
+            <form action="Controlador" method="post">
+                <h1>Pessoa CRUD</h1><br/><br/>
+                
+                <label>Código:</label><br/>
+                <input type="number" name="txtCodigoPessoa" /><br/><br/>
+                
+                <label>Nome:</label><br/>
+                <input type="text" name="txtNome" /><br/><br/>
+                
+                <label>Idade:</label><br/>
+                <input type="number" name="txtIdade" /><br/><br/>
+                
+                <label>Peso:</label><br/>
+                <input type="number" name="txtPeso" /><br/><br/>
+                
+                <input type="submit" name="b1" value="Gravar" />&nbsp;&nbsp;
+                <input type="submit" name="b1" value="Listar" />&nbsp;&nbsp;
+                <input type="submit" name="b1" value="Remover" />&nbsp;&nbsp;
+                <input type="submit" name="b1" value="Alterar" />&nbsp;&nbsp;
+            </form>
+        </fieldset>
+        <fieldset>
+            <form action="Controlador" method="post">
+                <h1>Bens CRUD</h1><br/><br/>
+                
+                <label>Código:</label><br/>
+                <input type="number" name="txtCodigoBem" /></br><br/>
+                
+                <label>Código do Dono:</label><br/>
+                <input type="number" name="txtCodDono" /></br><br/>
+                
+                <label>Descrição:</label><br/>
+                <input type="text" name="txtDescricao" /><br/><br/>
+                
+                <label>Valor:</label>
+                <input type="number" name="txtValor" /></br><br/>
+                
+                <input type="submit" name="b1" value="GravarBem" />&nbsp;&nbsp;
+                <input type="submit" name="b1" value="ListarBem" />&nbsp;&nbsp;
+                <input type="submit" name="b1" value="RemoverBem" />&nbsp;&nbsp;
+                <input type="submit" name="b1" value="AlterarBem" />&nbsp;&nbsp;
+            </form>
+        </fieldset>
+    </body>
+</html>

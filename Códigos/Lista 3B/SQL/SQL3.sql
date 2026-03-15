@@ -1,0 +1,18 @@
+DROP TABLE IF EXISTS Pessoa;
+DROP TABLE IF EXISTS Bem;
+
+CREATE TABLE Pessoa(
+codigo SERIAL PRIMARY KEY,
+nome VARCHAR(50),
+idade INT,
+peso FLOAT
+);
+
+CREATE TABLE Bem(
+codigo SERIAL PRIMARY KEY,
+descr VARCHAR(50),
+valor FLOAT,
+coddono INT NOT NULL REFERENCES Pessoa(codigo) ON DELETE CASCADE
+);
+
+-- drop table pessoa;

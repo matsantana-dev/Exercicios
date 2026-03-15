@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<html xmlns:th="http://www.thymeleaf.org">
+    <head>
+        <title>TODO supply a title</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <h1> Lista de Animais</h1>
+        <table border="1">
+            <tr>
+                <th>Código</th>
+                <th>Nome</th>
+                <th>Altura</th>
+                <th>Data de Nascimento</th>
+                <th>Peso Ideal</th>
+            </tr>
+            <tr th:each="pessoa : ${lista}">
+                <td th:text="${pessoa.codigo}"></td>
+                <td th:text="${pessoa.nome}"></td>
+                <td th:text="${pessoa.altura}"></td>
+                <td th:text="${pessoa.datanasc}"></td>
+                <td th:text="${#numbers.formatDecimal(pessoa.pesoIdeal, 1, 2)}"></td>
+            </tr>
+        </table>
+    </body>
+</html>
